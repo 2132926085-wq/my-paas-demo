@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>PaaS平台测试应用</title>
+    <style>
+        body { text-align: center; margin-top: 50px; }
+        h1 { color: #2c3e50; }
+        .time { color: #666; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <h1>PaaS平台测试演示应用</h1>
+    <p>这是一个运行在云端PaaS平台的简单Web应用</p>
+    <p class="time">当前系统时间：<span id="time"></span></p>
+    <p style="color: #999; font-size: 12px;">技术栈：纯HTML + JS</p>
+
+    <script>
+        function updateTime() {
+            document.getElementById('time').innerText = new Date().toLocaleString();
+        }
+        updateTime();
+        setInterval(updateTime, 1000);
+    </script>
+</body>
+</html>
